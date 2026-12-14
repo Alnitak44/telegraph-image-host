@@ -8,7 +8,7 @@
   "description": "连接 cf-pages/Telegraph-Image 自建图床",
   "author": "Alnitak44",
   "homepage": "https://github.com/cf-pages/Telegraph-Image",
-  "repository": "https://github.com/Alnitak44/telegraph-image",
+  "repository": "https://github.com/Alnitak44/telegraph-image-host",
   "mark": "TG",
   "color": "#1D9BF0",
   "icon": "assets/icon.svg"
